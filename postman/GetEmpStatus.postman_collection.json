@@ -1,0 +1,54 @@
+{
+  "info": {
+    "name": "GetEmpStatus Service",
+    "_postman_id": "c5d2d803-8f82-4ac0-8c3a-9a54d5580f04",
+    "description": "Collection for testing the GetEmpStatus API.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GetEmpStatus",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-token",
+            "value": "{{api_token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"NationalNumber\": \"NAT1001\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/GetEmpStatus",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "GetEmpStatus"
+          ]
+        },
+        "description": "Retrieves employee salary metrics and status."
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "api_token",
+      "value": "change-me"
+    }
+  ]
+}
+
+
